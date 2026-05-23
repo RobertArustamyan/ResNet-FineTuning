@@ -1,0 +1,5 @@
+.venv
+.idea
+
+best_model.pth
+data/
